@@ -139,3 +139,4 @@
 | 137 | [Maximum Depth of N-ary Tree](./LeetCode/Easy/Maximum%20Depth%20of%20N-ary%20Tree) | [LeetCode](https://leetcode.com/problems/maximum-depth-of-n-ary-tree/) | Easy | 28 Nov 2026 | 11:56 pm |
 | 138 | [N-ary Tree Preorder Traversal](./LeetCode/Easy/N-ary%20Tree%20Preorder%20Traversal) | [LeetCode](https://leetcode.com/problems/n-ary-tree-preorder-traversal/) | Easy | 29 Nov 2026 | 12:11 am |
 | 139 | [N-ary Tree Postorder Traversal](./LeetCode/Easy/N-ary%20Tree%20Postorder%20Traversal) | [LeetCode](https://leetcode.com/problems/n-ary-tree-postorder-traversal/) | Easy | 29 Nov 2026 | 12:18 am |
+| 140 | [Path Sum](./LeetCode/Easy/Path%20Sum) | [LeetCode](https://leetcode.com/problems/path-sum/) | Easy | 29 Nov 2026 | 12:35 am |
