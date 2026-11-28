@@ -1,11 +1,11 @@
 {
-  "totalSolved": 138,
-  "currentStreak": 11,
-  "maxStreak": 11,
-  "lastSyncDate": "2026-11-28",
+  "totalSolved": 139,
+  "currentStreak": 12,
+  "maxStreak": 12,
+  "lastSyncDate": "2026-11-29",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 63,
+    "easy": 64,
     "medium": 64,
     "hard": 8,
     "basic": 3
@@ -148,7 +148,8 @@
     "LeetCode_Number_of_Islands": true,
     "LeetCode_Keys_and_Rooms": true,
     "LeetCode_All_Paths_From_Source_to_Target": true,
-    "LeetCode_Maximum_Depth_of_N-ary_Tree": true
+    "LeetCode_Maximum_Depth_of_N-ary_Tree": true,
+    "LeetCode_N-ary_Tree_Preorder_Traversal": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -198,9 +199,10 @@
     "2026-11-25": 3,
     "2026-11-26": 1,
     "2026-11-27": 7,
-    "2026-11-28": 1
+    "2026-11-28": 1,
+    "2026-11-29": 1
   },
   "todayProblems": [
-    "Maximum Depth of N-ary Tree"
+    "N-ary Tree Preorder Traversal"
   ]
 }
