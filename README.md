@@ -138,3 +138,4 @@
 | 136 | [All Paths From Source to Target](./LeetCode/Medium/All%20Paths%20From%20Source%20to%20Target) | [LeetCode](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | 27 Nov 2026 | 11:53 pm |
 | 137 | [Maximum Depth of N-ary Tree](./LeetCode/Easy/Maximum%20Depth%20of%20N-ary%20Tree) | [LeetCode](https://leetcode.com/problems/maximum-depth-of-n-ary-tree/) | Easy | 28 Nov 2026 | 11:56 pm |
 | 138 | [N-ary Tree Preorder Traversal](./LeetCode/Easy/N-ary%20Tree%20Preorder%20Traversal) | [LeetCode](https://leetcode.com/problems/n-ary-tree-preorder-traversal/) | Easy | 29 Nov 2026 | 12:11 am |
+| 139 | [N-ary Tree Postorder Traversal](./LeetCode/Easy/N-ary%20Tree%20Postorder%20Traversal) | [LeetCode](https://leetcode.com/problems/n-ary-tree-postorder-traversal/) | Easy | 29 Nov 2026 | 12:18 am |
