@@ -1,12 +1,12 @@
 {
-  "totalSolved": 141,
+  "totalSolved": 142,
   "currentStreak": 12,
   "maxStreak": 12,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 66,
-    "medium": 64,
+    "medium": 65,
     "hard": 8,
     "basic": 3
   },
@@ -151,7 +151,8 @@
     "LeetCode_Maximum_Depth_of_N-ary_Tree": true,
     "LeetCode_N-ary_Tree_Preorder_Traversal": true,
     "LeetCode_N-ary_Tree_Postorder_Traversal": true,
-    "LeetCode_Path_Sum": true
+    "LeetCode_Path_Sum": true,
+    "LeetCode_Path_Sum_II": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -202,11 +203,12 @@
     "2026-11-26": 1,
     "2026-11-27": 7,
     "2026-11-28": 1,
-    "2026-11-29": 3
+    "2026-11-29": 4
   },
   "todayProblems": [
     "N-ary Tree Preorder Traversal",
     "N-ary Tree Postorder Traversal",
-    "Path Sum"
+    "Path Sum",
+    "Path Sum II"
   ]
 }
