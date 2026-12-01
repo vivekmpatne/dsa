@@ -143,3 +143,4 @@
 | 141 | [Path Sum II](./LeetCode/Medium/Path%20Sum%20II) | [LeetCode](https://leetcode.com/problems/path-sum-ii/) | Medium | 29 Nov 2026 | 12:45 am |
 | 142 | [Sum of Root To Leaf Binary Numbers](./LeetCode/Easy/Sum%20of%20Root%20To%20Leaf%20Binary%20Numbers) | [LeetCode](https://leetcode.com/problems/sum-of-root-to-leaf-binary-numbers/) | Easy | 29 Nov 2026 | 11:42 pm |
 | 143 | [Apply Discount Every n Orders](./LeetCode/Medium/Apply%20Discount%20Every%20n%20Orders) | [LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | 30 Nov 2026 | 11:58 pm |
+| 144 | [Most Frequent Subtree Sum](./LeetCode/Medium/Most%20Frequent%20Subtree%20Sum) | [LeetCode](https://leetcode.com/problems/most-frequent-subtree-sum/) | Medium | 01 Dec 2026 | 11:59 pm |
