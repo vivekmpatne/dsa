@@ -1,12 +1,12 @@
 {
-  "totalSolved": 145,
-  "currentStreak": 14,
-  "maxStreak": 14,
-  "lastSyncDate": "2026-12-01",
+  "totalSolved": 146,
+  "currentStreak": 15,
+  "maxStreak": 15,
+  "lastSyncDate": "2026-12-02",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 67,
-    "medium": 67,
+    "medium": 68,
     "hard": 8,
     "basic": 3
   },
@@ -155,7 +155,8 @@
     "LeetCode_Path_Sum_II": true,
     "LeetCode_Sum_of_Root_To_Leaf_Binary_Numbers": true,
     "LeetCode_Apply_Discount_Every_n_Orders": true,
-    "LeetCode_Most_Frequent_Subtree_Sum": true
+    "LeetCode_Most_Frequent_Subtree_Sum": true,
+    "GeeksForGeeks_Largest_Subtree_Sum": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -208,9 +209,10 @@
     "2026-11-28": 1,
     "2026-11-29": 5,
     "2026-11-30": 1,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-02": 1
   },
   "todayProblems": [
-    "Most Frequent Subtree Sum"
+    "Largest Subtree Sum"
   ]
 }
