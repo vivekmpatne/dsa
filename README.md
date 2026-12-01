@@ -145,3 +145,4 @@
 | 143 | [Apply Discount Every n Orders](./LeetCode/Medium/Apply%20Discount%20Every%20n%20Orders) | [LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | 30 Nov 2026 | 11:58 pm |
 | 144 | [Most Frequent Subtree Sum](./LeetCode/Medium/Most%20Frequent%20Subtree%20Sum) | [LeetCode](https://leetcode.com/problems/most-frequent-subtree-sum/) | Medium | 01 Dec 2026 | 11:59 pm |
 | 145 | [Largest Subtree Sum](./GeeksForGeeks/Medium/Largest%20Subtree%20Sum) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/largest-subtree-sum-in-a-tree/1) | Medium | 02 Dec 2026 | 04:01 am |
+| 146 | [Diameter of Binary Tree](./LeetCode/Easy/Diameter%20of%20Binary%20Tree) | [LeetCode](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | 02 Dec 2026 | 04:07 am |
