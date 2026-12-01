@@ -1,13 +1,13 @@
 {
-  "totalSolved": 148,
+  "totalSolved": 149,
   "currentStreak": 15,
   "maxStreak": 15,
   "lastSyncDate": "2026-12-02",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 68,
     "medium": 69,
-    "hard": 8,
+    "hard": 9,
     "basic": 3
   },
   "syncedProblems": {
@@ -158,7 +158,8 @@
     "LeetCode_Most_Frequent_Subtree_Sum": true,
     "GeeksForGeeks_Largest_Subtree_Sum": true,
     "LeetCode_Diameter_of_Binary_Tree": true,
-    "LeetCode_Construct_String_from_Binary_Tree": true
+    "LeetCode_Construct_String_from_Binary_Tree": true,
+    "LeetCode_Binary_Tree_Maximum_Path_Sum": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -212,11 +213,12 @@
     "2026-11-29": 5,
     "2026-11-30": 1,
     "2026-12-01": 1,
-    "2026-12-02": 3
+    "2026-12-02": 4
   },
   "todayProblems": [
     "Largest Subtree Sum",
     "Diameter of Binary Tree",
-    "Construct String from Binary Tree"
+    "Construct String from Binary Tree",
+    "Binary Tree Maximum Path Sum"
   ]
 }
