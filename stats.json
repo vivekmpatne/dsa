@@ -1,13 +1,13 @@
 {
-  "totalSolved": 151,
-  "currentStreak": 15,
-  "maxStreak": 15,
-  "lastSyncDate": "2026-12-02",
-  "todayCount": 6,
+  "totalSolved": 152,
+  "currentStreak": 16,
+  "maxStreak": 16,
+  "lastSyncDate": "2026-12-03",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 68,
     "medium": 71,
-    "hard": 9,
+    "hard": 10,
     "basic": 3
   },
   "syncedProblems": {
@@ -161,7 +161,8 @@
     "LeetCode_Construct_String_from_Binary_Tree": true,
     "LeetCode_Binary_Tree_Maximum_Path_Sum": true,
     "LeetCode_House_Robber_III": true,
-    "LeetCode_Smallest_String_With_Swaps": true
+    "LeetCode_Smallest_String_With_Swaps": true,
+    "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -215,14 +216,10 @@
     "2026-11-29": 5,
     "2026-11-30": 1,
     "2026-12-01": 1,
-    "2026-12-02": 6
+    "2026-12-02": 6,
+    "2026-12-03": 1
   },
   "todayProblems": [
-    "Largest Subtree Sum",
-    "Diameter of Binary Tree",
-    "Construct String from Binary Tree",
-    "Binary Tree Maximum Path Sum",
-    "House Robber III",
-    "Smallest String With Swaps"
+    "Sort Items by Groups Respecting Dependencies"
   ]
 }

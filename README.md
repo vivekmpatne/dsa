@@ -150,3 +150,4 @@
 | 148 | [Binary Tree Maximum Path Sum](./LeetCode/Hard/Binary%20Tree%20Maximum%20Path%20Sum) | [LeetCode](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | 02 Dec 2026 | 04:23 am |
 | 149 | [House Robber III](./LeetCode/Medium/House%20Robber%20III) | [LeetCode](https://leetcode.com/problems/house-robber-iii/) | Medium | 02 Dec 2026 | 04:31 am |
 | 150 | [Smallest String With Swaps](./LeetCode/Medium/Smallest%20String%20With%20Swaps) | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | 02 Dec 2026 | 10:34 pm |
+| 151 | [Sort Items by Groups Respecting Dependencies](./LeetCode/Hard/Sort%20Items%20by%20Groups%20Respecting%20Dependencies) | [LeetCode](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | 03 Dec 2026 | 09:54 pm |
