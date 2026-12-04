@@ -1,0 +1,13 @@
+class Solution {
+public:
+    int minQueenMoves(vector<int>& source, vector<int>& target) {
+        if(source[0] == target[0] && source[1] == target[1]) return 0;
+
+        bool isDiagonal = abs(source[0]-target[0]) == abs(source[1] - target[1]);
+        bool isSameRowOrCol = source[0] == target[0] || source[1] == target[1];
+
+        if( isDiagonal || isSameRowOrCol ) return 1;
+
+        return 2;
+    }
+};
