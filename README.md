@@ -152,3 +152,4 @@
 | 150 | [Smallest String With Swaps](./LeetCode/Medium/Smallest%20String%20With%20Swaps) | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | 02 Dec 2026 | 10:34 pm |
 | 151 | [Sort Items by Groups Respecting Dependencies](./LeetCode/Hard/Sort%20Items%20by%20Groups%20Respecting%20Dependencies) | [LeetCode](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | 03 Dec 2026 | 09:54 pm |
 | 152 | [Minimum Queen Moves to Reach Target](./LeetCode/Easy/Minimum%20Queen%20Moves%20to%20Reach%20Target) | [LeetCode](https://leetcode.com/problems/minimum-queen-moves-to-reach-target/) | Easy | 04 Dec 2026 | 07:34 pm |
+| 153 | [Game of Divisible Sums](./LeetCode/Medium/Game%20of%20Divisible%20Sums) | [LeetCode](https://leetcode.com/problems/game-of-divisible-sums/) | Medium | 04 Dec 2026 | 11:13 pm |

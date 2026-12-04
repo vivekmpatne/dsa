@@ -1,12 +1,12 @@
 {
-  "totalSolved": 153,
+  "totalSolved": 154,
   "currentStreak": 17,
   "maxStreak": 17,
   "lastSyncDate": "2026-12-04",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 69,
-    "medium": 71,
+    "medium": 72,
     "hard": 10,
     "basic": 3
   },
@@ -163,7 +163,8 @@
     "LeetCode_House_Robber_III": true,
     "LeetCode_Smallest_String_With_Swaps": true,
     "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true,
-    "LeetCode_Minimum_Queen_Moves_to_Reach_Target": true
+    "LeetCode_Minimum_Queen_Moves_to_Reach_Target": true,
+    "LeetCode_Game_of_Divisible_Sums": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -219,9 +220,10 @@
     "2026-12-01": 1,
     "2026-12-02": 6,
     "2026-12-03": 1,
-    "2026-12-04": 1
+    "2026-12-04": 2
   },
   "todayProblems": [
-    "Minimum Queen Moves to Reach Target"
+    "Minimum Queen Moves to Reach Target",
+    "Game of Divisible Sums"
   ]
 }
