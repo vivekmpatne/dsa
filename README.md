@@ -154,3 +154,4 @@
 | 152 | [Minimum Queen Moves to Reach Target](./LeetCode/Easy/Minimum%20Queen%20Moves%20to%20Reach%20Target) | [LeetCode](https://leetcode.com/problems/minimum-queen-moves-to-reach-target/) | Easy | 04 Dec 2026 | 07:34 pm |
 | 153 | [Game of Divisible Sums](./LeetCode/Medium/Game%20of%20Divisible%20Sums) | [LeetCode](https://leetcode.com/problems/game-of-divisible-sums/) | Medium | 04 Dec 2026 | 11:13 pm |
 | 154 | [Kids With the Greatest Number of Candies](./LeetCode/Easy/Kids%20With%20the%20Greatest%20Number%20of%20Candies) | [LeetCode](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | 05 Dec 2026 | 11:49 pm |
+| 155 | [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | 06 Dec 2026 | 07:15 pm |
