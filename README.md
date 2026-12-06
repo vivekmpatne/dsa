@@ -156,3 +156,4 @@
 | 154 | [Kids With the Greatest Number of Candies](./LeetCode/Easy/Kids%20With%20the%20Greatest%20Number%20of%20Candies) | [LeetCode](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | 05 Dec 2026 | 11:49 pm |
 | 155 | [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | 06 Dec 2026 | 07:15 pm |
 | 156 | [2294C. Double Split Experiment](./Codeforces/Hard/2294C.%20Double%20Split%20Experiment) | [Codeforces](https://codeforces.com/problemset/problem/2294/C) | Hard | 06 Dec 2026 | 07:17 pm |
+| 157 | [2292D. Unexpected Precipitation](./Codeforces/Hard/2292D.%20Unexpected%20Precipitation) | [Codeforces](https://codeforces.com/problemset/problem/2292/D) | Hard | 06 Dec 2026 | 07:21 pm |
