@@ -1,13 +1,13 @@
 {
-  "totalSolved": 156,
+  "totalSolved": 157,
   "currentStreak": 19,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-06",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 71,
     "medium": 72,
-    "hard": 10,
+    "hard": 11,
     "basic": 3
   },
   "syncedProblems": {
@@ -166,7 +166,8 @@
     "LeetCode_Minimum_Queen_Moves_to_Reach_Target": true,
     "LeetCode_Game_of_Divisible_Sums": true,
     "LeetCode_Kids_With_the_Greatest_Number_of_Candies": true,
-    "LeetCode_Merge_Two_Sorted_Lists": true
+    "LeetCode_Merge_Two_Sorted_Lists": true,
+    "Codeforces_2294C._Double_Split_Experiment": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -224,9 +225,10 @@
     "2026-12-03": 1,
     "2026-12-04": 2,
     "2026-12-05": 1,
-    "2026-12-06": 1
+    "2026-12-06": 2
   },
   "todayProblems": [
-    "Merge Two Sorted Lists"
+    "Merge Two Sorted Lists",
+    "2294C. Double Split Experiment"
   ]
 }

@@ -155,3 +155,4 @@
 | 153 | [Game of Divisible Sums](./LeetCode/Medium/Game%20of%20Divisible%20Sums) | [LeetCode](https://leetcode.com/problems/game-of-divisible-sums/) | Medium | 04 Dec 2026 | 11:13 pm |
 | 154 | [Kids With the Greatest Number of Candies](./LeetCode/Easy/Kids%20With%20the%20Greatest%20Number%20of%20Candies) | [LeetCode](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | 05 Dec 2026 | 11:49 pm |
 | 155 | [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | 06 Dec 2026 | 07:15 pm |
+| 156 | [2294C. Double Split Experiment](./Codeforces/Hard/2294C.%20Double%20Split%20Experiment) | [Codeforces](https://codeforces.com/problemset/problem/2294/C) | Hard | 06 Dec 2026 | 07:17 pm |
