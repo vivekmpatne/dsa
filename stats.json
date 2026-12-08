@@ -1,12 +1,12 @@
 {
-  "totalSolved": 159,
-  "currentStreak": 20,
-  "maxStreak": 20,
-  "lastSyncDate": "2026-12-07",
+  "totalSolved": 160,
+  "currentStreak": 21,
+  "maxStreak": 21,
+  "lastSyncDate": "2026-12-08",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 71,
-    "medium": 73,
+    "medium": 74,
     "hard": 12,
     "basic": 3
   },
@@ -169,7 +169,8 @@
     "LeetCode_Merge_Two_Sorted_Lists": true,
     "Codeforces_2294C._Double_Split_Experiment": true,
     "Codeforces_2292D._Unexpected_Precipitation": true,
-    "LeetCode_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters": true
+    "LeetCode_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters": true,
+    "LeetCode_Minimum_Average_Difference": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -228,9 +229,10 @@
     "2026-12-04": 2,
     "2026-12-05": 1,
     "2026-12-06": 3,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
   },
   "todayProblems": [
-    "Minimum Number of Food Buckets to Feed the Hamsters"
+    "Minimum Average Difference"
   ]
 }

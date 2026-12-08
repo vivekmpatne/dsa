@@ -158,3 +158,4 @@
 | 156 | [2294C. Double Split Experiment](./Codeforces/Hard/2294C.%20Double%20Split%20Experiment) | [Codeforces](https://codeforces.com/problemset/problem/2294/C) | Hard | 06 Dec 2026 | 07:17 pm |
 | 157 | [2292D. Unexpected Precipitation](./Codeforces/Hard/2292D.%20Unexpected%20Precipitation) | [Codeforces](https://codeforces.com/problemset/problem/2292/D) | Hard | 06 Dec 2026 | 07:21 pm |
 | 158 | [Minimum Number of Food Buckets to Feed the Hamsters](./LeetCode/Medium/Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters) | [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 07 Dec 2026 | 08:40 pm |
+| 159 | [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | Medium | 08 Dec 2026 | 03:04 pm |
