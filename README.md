@@ -160,3 +160,4 @@
 | 158 | [Minimum Number of Food Buckets to Feed the Hamsters](./LeetCode/Medium/Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters) | [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 07 Dec 2026 | 08:40 pm |
 | 159 | [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | Medium | 08 Dec 2026 | 03:04 pm |
 | 160 | [Match Substring After Replacement](./LeetCode/Hard/Match%20Substring%20After%20Replacement) | [LeetCode](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | 09 Dec 2026 | 05:34 pm |
+| 161 | [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | 11 Dec 2026 | 09:58 pm |
