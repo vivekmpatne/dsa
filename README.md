@@ -165,3 +165,4 @@
 | 163 | [Prime Destruction](./Codeforces/Hard/Prime%20Destruction) | [Codeforces](https://codeforces.com/contest/2266/problem/E) | Hard | 12 Dec 2026 | 10:33 pm |
 | 164 | [Good Contest](./Codeforces/Easy/Good%20Contest) | [Codeforces](https://codeforces.com/contest/2266/problem/A) | Easy | 12 Dec 2026 | 10:50 pm |
 | 165 | [Three Piles](./Codeforces/Easy/Three%20Piles) | [Codeforces](https://codeforces.com/contest/2266/problem/B) | Easy | 12 Dec 2026 | 10:58 pm |
+| 166 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 09:32 am |
