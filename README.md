@@ -168,3 +168,4 @@
 | 166 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 09:32 am |
 | 167 | [Longest Subsequence With Prime Differences I](./LeetCode/Easy/Longest%20Subsequence%20With%20Prime%20Differences%20I) | [LeetCode](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | Easy | 13 Dec 2026 | 05:32 pm |
 | 168 | [To Be Or Not To Be](./LeetCode/Easy/To%20Be%20Or%20Not%20To%20Be) | [LeetCode](https://leetcode.com/problems/to-be-or-not-to-be/) | Easy | 15 Dec 2026 | 11:12 pm |
+| 169 | [Counter II](./LeetCode/Easy/Counter%20II) | [LeetCode](https://leetcode.com/problems/counter-ii/) | Easy | 15 Dec 2026 | 11:22 pm |
