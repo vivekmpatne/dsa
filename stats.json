@@ -1,11 +1,11 @@
 {
-  "totalSolved": 172,
-  "currentStreak": 2,
+  "totalSolved": 173,
+  "currentStreak": 3,
   "maxStreak": 22,
-  "lastSyncDate": "2026-12-16",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-17",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 79,
+    "easy": 80,
     "medium": 76,
     "hard": 14,
     "basic": 3
@@ -182,7 +182,8 @@
     "LeetCode_To_Be_Or_Not_To_Be": true,
     "LeetCode_Counter_II": true,
     "LeetCode_Apply_Transform_Over_Each_Element_in_Array": true,
-    "LeetCode_Filter_Elements_from_Array": true
+    "LeetCode_Filter_Elements_from_Array": true,
+    "LeetCode_Array_Reduce_Transformation": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -248,10 +249,10 @@
     "2026-12-12": 4,
     "2026-12-13": 2,
     "2026-12-15": 2,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-17": 1
   },
   "todayProblems": [
-    "Apply Transform Over Each Element in Array",
-    "Filter Elements from Array"
+    "Array Reduce Transformation"
   ]
 }
