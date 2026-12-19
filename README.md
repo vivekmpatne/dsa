@@ -187,3 +187,4 @@
 | 185 | [Debounce](./LeetCode/Medium/Debounce) | [LeetCode](https://leetcode.com/problems/debounce/) | Medium | 20 Dec 2026 | 02:12 am |
 | 186 | [Execute Asynchronous Functions in Parallel](./LeetCode/Medium/Execute%20Asynchronous%20Functions%20in%20Parallel) | [LeetCode](https://leetcode.com/problems/execute-asynchronous-functions-in-parallel/) | Medium | 20 Dec 2026 | 02:23 am |
 | 187 | [Is Object Empty](./LeetCode/Easy/Is%20Object%20Empty) | [LeetCode](https://leetcode.com/problems/is-object-empty/) | Easy | 20 Dec 2026 | 02:28 am |
+| 188 | [Chunk Array](./LeetCode/Easy/Chunk%20Array) | [LeetCode](https://leetcode.com/problems/chunk-array/) | Easy | 20 Dec 2026 | 02:30 am |
