@@ -194,3 +194,4 @@
 | 192 | [Join Two Arrays by ID](./LeetCode/Medium/Join%20Two%20Arrays%20by%20ID) | [LeetCode](https://leetcode.com/problems/join-two-arrays-by-id/) | Medium | 20 Dec 2026 | 02:40 am |
 | 193 | [Flatten Deeply Nested Array](./LeetCode/Medium/Flatten%20Deeply%20Nested%20Array) | [LeetCode](https://leetcode.com/problems/flatten-deeply-nested-array/) | Medium | 20 Dec 2026 | 02:44 am |
 | 194 | [Compact Object](./LeetCode/Medium/Compact%20Object) | [LeetCode](https://leetcode.com/problems/compact-object/) | Medium | 20 Dec 2026 | 02:45 am |
+| 195 | [Event Emitter](./LeetCode/Medium/Event%20Emitter) | [LeetCode](https://leetcode.com/problems/event-emitter/) | Medium | 20 Dec 2026 | 02:47 am |
