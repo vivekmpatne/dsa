@@ -1,11 +1,11 @@
 {
-  "totalSolved": 181,
+  "totalSolved": 182,
   "currentStreak": 2,
   "maxStreak": 22,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
-    "easy": 86,
+    "easy": 87,
     "medium": 78,
     "hard": 14,
     "basic": 3
@@ -191,7 +191,8 @@
     "LeetCode_Allow_One_Function_Call": true,
     "LeetCode_Memoize": true,
     "LeetCode_Add_Two_Promises": true,
-    "LeetCode_Sleep": true
+    "LeetCode_Sleep": true,
+    "LeetCode_Timeout_Cancellation": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -260,7 +261,7 @@
     "2026-12-16": 2,
     "2026-12-17": 1,
     "2026-12-19": 2,
-    "2026-12-20": 6
+    "2026-12-20": 7
   },
   "todayProblems": [
     "Function Composition",
@@ -268,6 +269,7 @@
     "Allow One Function Call",
     "Memoize",
     "Add Two Promises",
-    "Sleep"
+    "Sleep",
+    "Timeout Cancellation"
   ]
 }
