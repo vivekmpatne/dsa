@@ -1,11 +1,11 @@
 {
-  "totalSolved": 198,
+  "totalSolved": 199,
   "currentStreak": 2,
   "maxStreak": 22,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 23,
+  "todayCount": 24,
   "difficultyCounts": {
-    "easy": 94,
+    "easy": 95,
     "medium": 87,
     "hard": 14,
     "basic": 3
@@ -208,7 +208,8 @@
     "LeetCode_Compact_Object": true,
     "LeetCode_Event_Emitter": true,
     "LeetCode_Array_Wrapper": true,
-    "LeetCode_Calculator_with_Method_Chaining": true
+    "LeetCode_Calculator_with_Method_Chaining": true,
+    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -277,7 +278,7 @@
     "2026-12-16": 2,
     "2026-12-17": 1,
     "2026-12-19": 2,
-    "2026-12-20": 23
+    "2026-12-20": 24
   },
   "todayProblems": [
     "Function Composition",
@@ -302,6 +303,7 @@
     "Compact Object",
     "Event Emitter",
     "Array Wrapper",
-    "Calculator with Method Chaining"
+    "Calculator with Method Chaining",
+    "Check If String Is a Prefix of Array"
   ]
 }
