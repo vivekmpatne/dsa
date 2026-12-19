@@ -1,11 +1,11 @@
 {
-  "totalSolved": 189,
+  "totalSolved": 190,
   "currentStreak": 2,
   "maxStreak": 22,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 14,
+  "todayCount": 15,
   "difficultyCounts": {
-    "easy": 90,
+    "easy": 91,
     "medium": 82,
     "hard": 14,
     "basic": 3
@@ -199,7 +199,8 @@
     "LeetCode_Debounce": true,
     "LeetCode_Execute_Asynchronous_Functions_in_Parallel": true,
     "LeetCode_Is_Object_Empty": true,
-    "LeetCode_Chunk_Array": true
+    "LeetCode_Chunk_Array": true,
+    "LeetCode_Array_Prototype_Last": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -268,7 +269,7 @@
     "2026-12-16": 2,
     "2026-12-17": 1,
     "2026-12-19": 2,
-    "2026-12-20": 14
+    "2026-12-20": 15
   },
   "todayProblems": [
     "Function Composition",
@@ -284,6 +285,7 @@
     "Debounce",
     "Execute Asynchronous Functions in Parallel",
     "Is Object Empty",
-    "Chunk Array"
+    "Chunk Array",
+    "Array Prototype Last"
   ]
 }
