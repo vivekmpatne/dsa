@@ -1,11 +1,11 @@
 {
-  "totalSolved": 175,
-  "currentStreak": 1,
+  "totalSolved": 176,
+  "currentStreak": 2,
   "maxStreak": 22,
-  "lastSyncDate": "2026-12-19",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-20",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 81,
+    "easy": 82,
     "medium": 77,
     "hard": 14,
     "basic": 3
@@ -185,7 +185,8 @@
     "LeetCode_Filter_Elements_from_Array": true,
     "LeetCode_Array_Reduce_Transformation": true,
     "LeetCode_Count_Subarrays_With_Exactly_Two_Equal_Endpoints": true,
-    "LeetCode_Sum_of_Subarray_Extremum_Ratios_I": true
+    "LeetCode_Sum_of_Subarray_Extremum_Ratios_I": true,
+    "LeetCode_Function_Composition": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -253,10 +254,10 @@
     "2026-12-15": 2,
     "2026-12-16": 2,
     "2026-12-17": 1,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 1
   },
   "todayProblems": [
-    "Count Subarrays With Exactly Two Equal Endpoints",
-    "Sum of Subarray Extremum Ratios I"
+    "Function Composition"
   ]
 }

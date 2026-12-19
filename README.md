@@ -174,3 +174,4 @@
 | 172 | [Array Reduce Transformation](./LeetCode/Easy/Array%20Reduce%20Transformation) | [LeetCode](https://leetcode.com/problems/array-reduce-transformation/) | Easy | 17 Dec 2026 | 08:02 pm |
 | 173 | [Count Subarrays With Exactly Two Equal Endpoints](./LeetCode/Medium/Count%20Subarrays%20With%20Exactly%20Two%20Equal%20Endpoints) | [LeetCode](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | Medium | 19 Dec 2026 | 10:00 pm |
 | 174 | [Sum of Subarray Extremum Ratios I](./LeetCode/Easy/Sum%20of%20Subarray%20Extremum%20Ratios%20I) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | Easy | 19 Dec 2026 | 10:10 pm |
+| 175 | [Function Composition](./LeetCode/Easy/Function%20Composition) | [LeetCode](https://leetcode.com/problems/function-composition/) | Easy | 20 Dec 2026 | 01:41 am |
