@@ -1,12 +1,12 @@
 {
-  "totalSolved": 193,
+  "totalSolved": 194,
   "currentStreak": 2,
   "maxStreak": 22,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 18,
+  "todayCount": 19,
   "difficultyCounts": {
     "easy": 92,
-    "medium": 84,
+    "medium": 85,
     "hard": 14,
     "basic": 3
   },
@@ -203,7 +203,8 @@
     "LeetCode_Array_Prototype_Last": true,
     "LeetCode_Group_By": true,
     "LeetCode_Sort_By": true,
-    "LeetCode_Join_Two_Arrays_by_ID": true
+    "LeetCode_Join_Two_Arrays_by_ID": true,
+    "LeetCode_Flatten_Deeply_Nested_Array": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -272,7 +273,7 @@
     "2026-12-16": 2,
     "2026-12-17": 1,
     "2026-12-19": 2,
-    "2026-12-20": 18
+    "2026-12-20": 19
   },
   "todayProblems": [
     "Function Composition",
@@ -292,6 +293,7 @@
     "Array Prototype Last",
     "Group By",
     "Sort By",
-    "Join Two Arrays by ID"
+    "Join Two Arrays by ID",
+    "Flatten Deeply Nested Array"
   ]
 }
