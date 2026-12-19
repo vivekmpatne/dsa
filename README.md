@@ -182,3 +182,4 @@
 | 180 | [Sleep](./LeetCode/Easy/Sleep) | [LeetCode](https://leetcode.com/problems/sleep/) | Easy | 20 Dec 2026 | 01:55 am |
 | 181 | [Timeout Cancellation](./LeetCode/Easy/Timeout%20Cancellation) | [LeetCode](https://leetcode.com/problems/timeout-cancellation/) | Easy | 20 Dec 2026 | 01:58 am |
 | 182 | [Interval Cancellation](./LeetCode/Easy/Interval%20Cancellation) | [LeetCode](https://leetcode.com/problems/interval-cancellation/) | Easy | 20 Dec 2026 | 02:01 am |
+| 183 | [Promise Time Limit](./LeetCode/Medium/Promise%20Time%20Limit) | [LeetCode](https://leetcode.com/problems/promise-time-limit/) | Medium | 20 Dec 2026 | 02:03 am |
