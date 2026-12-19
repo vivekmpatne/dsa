@@ -185,3 +185,4 @@
 | 183 | [Promise Time Limit](./LeetCode/Medium/Promise%20Time%20Limit) | [LeetCode](https://leetcode.com/problems/promise-time-limit/) | Medium | 20 Dec 2026 | 02:03 am |
 | 184 | [Cache With Time Limit](./LeetCode/Medium/Cache%20With%20Time%20Limit) | [LeetCode](https://leetcode.com/problems/cache-with-time-limit/) | Medium | 20 Dec 2026 | 02:10 am |
 | 185 | [Debounce](./LeetCode/Medium/Debounce) | [LeetCode](https://leetcode.com/problems/debounce/) | Medium | 20 Dec 2026 | 02:12 am |
+| 186 | [Execute Asynchronous Functions in Parallel](./LeetCode/Medium/Execute%20Asynchronous%20Functions%20in%20Parallel) | [LeetCode](https://leetcode.com/problems/execute-asynchronous-functions-in-parallel/) | Medium | 20 Dec 2026 | 02:23 am |
