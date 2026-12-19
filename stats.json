@@ -1,12 +1,12 @@
 {
-  "totalSolved": 173,
-  "currentStreak": 3,
+  "totalSolved": 174,
+  "currentStreak": 1,
   "maxStreak": 22,
-  "lastSyncDate": "2026-12-17",
+  "lastSyncDate": "2026-12-19",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 80,
-    "medium": 76,
+    "medium": 77,
     "hard": 14,
     "basic": 3
   },
@@ -183,7 +183,8 @@
     "LeetCode_Counter_II": true,
     "LeetCode_Apply_Transform_Over_Each_Element_in_Array": true,
     "LeetCode_Filter_Elements_from_Array": true,
-    "LeetCode_Array_Reduce_Transformation": true
+    "LeetCode_Array_Reduce_Transformation": true,
+    "LeetCode_Count_Subarrays_With_Exactly_Two_Equal_Endpoints": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -250,9 +251,10 @@
     "2026-12-13": 2,
     "2026-12-15": 2,
     "2026-12-16": 2,
-    "2026-12-17": 1
+    "2026-12-17": 1,
+    "2026-12-19": 1
   },
   "todayProblems": [
-    "Array Reduce Transformation"
+    "Count Subarrays With Exactly Two Equal Endpoints"
   ]
 }

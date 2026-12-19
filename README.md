@@ -172,3 +172,4 @@
 | 170 | [Apply Transform Over Each Element in Array](./LeetCode/Easy/Apply%20Transform%20Over%20Each%20Element%20in%20Array) | [LeetCode](https://leetcode.com/problems/apply-transform-over-each-element-in-array/) | Easy | 16 Dec 2026 | 09:11 pm |
 | 171 | [Filter Elements from Array](./LeetCode/Easy/Filter%20Elements%20from%20Array) | [LeetCode](https://leetcode.com/problems/filter-elements-from-array/) | Easy | 16 Dec 2026 | 11:53 pm |
 | 172 | [Array Reduce Transformation](./LeetCode/Easy/Array%20Reduce%20Transformation) | [LeetCode](https://leetcode.com/problems/array-reduce-transformation/) | Easy | 17 Dec 2026 | 08:02 pm |
+| 173 | [Count Subarrays With Exactly Two Equal Endpoints](./LeetCode/Medium/Count%20Subarrays%20With%20Exactly%20Two%20Equal%20Endpoints) | [LeetCode](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | Medium | 19 Dec 2026 | 10:00 pm |
