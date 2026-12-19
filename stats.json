@@ -1,12 +1,12 @@
 {
-  "totalSolved": 178,
+  "totalSolved": 179,
   "currentStreak": 2,
   "maxStreak": 22,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 84,
-    "medium": 77,
+    "medium": 78,
     "hard": 14,
     "basic": 3
   },
@@ -188,7 +188,8 @@
     "LeetCode_Sum_of_Subarray_Extremum_Ratios_I": true,
     "LeetCode_Function_Composition": true,
     "LeetCode_Return_Length_of_Arguments_Passed": true,
-    "LeetCode_Allow_One_Function_Call": true
+    "LeetCode_Allow_One_Function_Call": true,
+    "LeetCode_Memoize": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -257,11 +258,12 @@
     "2026-12-16": 2,
     "2026-12-17": 1,
     "2026-12-19": 2,
-    "2026-12-20": 3
+    "2026-12-20": 4
   },
   "todayProblems": [
     "Function Composition",
     "Return Length of Arguments Passed",
-    "Allow One Function Call"
+    "Allow One Function Call",
+    "Memoize"
   ]
 }

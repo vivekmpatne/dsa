@@ -177,3 +177,4 @@
 | 175 | [Function Composition](./LeetCode/Easy/Function%20Composition) | [LeetCode](https://leetcode.com/problems/function-composition/) | Easy | 20 Dec 2026 | 01:41 am |
 | 176 | [Return Length of Arguments Passed](./LeetCode/Easy/Return%20Length%20of%20Arguments%20Passed) | [LeetCode](https://leetcode.com/problems/return-length-of-arguments-passed/) | Easy | 20 Dec 2026 | 01:43 am |
 | 177 | [Allow One Function Call](./LeetCode/Easy/Allow%20One%20Function%20Call) | [LeetCode](https://leetcode.com/problems/allow-one-function-call/) | Easy | 20 Dec 2026 | 01:45 am |
+| 178 | [Memoize](./LeetCode/Medium/Memoize) | [LeetCode](https://leetcode.com/problems/memoize/) | Medium | 20 Dec 2026 | 01:48 am |
