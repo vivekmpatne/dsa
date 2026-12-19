@@ -176,3 +176,4 @@
 | 174 | [Sum of Subarray Extremum Ratios I](./LeetCode/Easy/Sum%20of%20Subarray%20Extremum%20Ratios%20I) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | Easy | 19 Dec 2026 | 10:10 pm |
 | 175 | [Function Composition](./LeetCode/Easy/Function%20Composition) | [LeetCode](https://leetcode.com/problems/function-composition/) | Easy | 20 Dec 2026 | 01:41 am |
 | 176 | [Return Length of Arguments Passed](./LeetCode/Easy/Return%20Length%20of%20Arguments%20Passed) | [LeetCode](https://leetcode.com/problems/return-length-of-arguments-passed/) | Easy | 20 Dec 2026 | 01:43 am |
+| 177 | [Allow One Function Call](./LeetCode/Easy/Allow%20One%20Function%20Call) | [LeetCode](https://leetcode.com/problems/allow-one-function-call/) | Easy | 20 Dec 2026 | 01:45 am |
