@@ -198,3 +198,4 @@
 | 196 | [Array Wrapper](./LeetCode/Easy/Array%20Wrapper) | [LeetCode](https://leetcode.com/problems/array-wrapper/) | Easy | 20 Dec 2026 | 02:49 am |
 | 197 | [Calculator with Method Chaining](./LeetCode/Easy/Calculator%20with%20Method%20Chaining) | [LeetCode](https://leetcode.com/problems/calculator-with-method-chaining/) | Easy | 20 Dec 2026 | 02:53 am |
 | 198 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 20 Dec 2026 | 02:59 am |
+| 199 | [Minimum Deletions for At Most K Distinct Characters](./LeetCode/Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters) | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | 22 Dec 2026 | 06:23 pm |

@@ -1,11 +1,11 @@
 {
-  "totalSolved": 199,
-  "currentStreak": 2,
+  "totalSolved": 200,
+  "currentStreak": 1,
   "maxStreak": 22,
-  "lastSyncDate": "2026-12-20",
-  "todayCount": 24,
+  "lastSyncDate": "2026-12-22",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 95,
+    "easy": 96,
     "medium": 87,
     "hard": 14,
     "basic": 3
@@ -209,7 +209,8 @@
     "LeetCode_Event_Emitter": true,
     "LeetCode_Array_Wrapper": true,
     "LeetCode_Calculator_with_Method_Chaining": true,
-    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true
+    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true,
+    "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -278,32 +279,10 @@
     "2026-12-16": 2,
     "2026-12-17": 1,
     "2026-12-19": 2,
-    "2026-12-20": 24
+    "2026-12-20": 24,
+    "2026-12-22": 1
   },
   "todayProblems": [
-    "Function Composition",
-    "Return Length of Arguments Passed",
-    "Allow One Function Call",
-    "Memoize",
-    "Add Two Promises",
-    "Sleep",
-    "Timeout Cancellation",
-    "Interval Cancellation",
-    "Promise Time Limit",
-    "Cache With Time Limit",
-    "Debounce",
-    "Execute Asynchronous Functions in Parallel",
-    "Is Object Empty",
-    "Chunk Array",
-    "Array Prototype Last",
-    "Group By",
-    "Sort By",
-    "Join Two Arrays by ID",
-    "Flatten Deeply Nested Array",
-    "Compact Object",
-    "Event Emitter",
-    "Array Wrapper",
-    "Calculator with Method Chaining",
-    "Check If String Is a Prefix of Array"
+    "Minimum Deletions for At Most K Distinct Characters"
   ]
 }
