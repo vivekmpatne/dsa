@@ -200,3 +200,4 @@
 | 198 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 20 Dec 2026 | 02:59 am |
 | 199 | [Minimum Deletions for At Most K Distinct Characters](./LeetCode/Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters) | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | 22 Dec 2026 | 06:23 pm |
 | 200 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 12:08 pm |
+| 201 | [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | 30 Dec 2026 | 08:48 pm |
