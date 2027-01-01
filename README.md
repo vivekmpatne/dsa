@@ -202,3 +202,4 @@
 | 200 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 12:08 pm |
 | 201 | [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | 30 Dec 2026 | 08:48 pm |
 | 202 | [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) | [LeetCode](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | 31 Dec 2026 | 11:37 pm |
+| 203 | [Sort Colors](./LeetCode/Medium/Sort%20Colors) | [LeetCode](https://leetcode.com/problems/sort-colors/) | Medium | 02 Jan 2027 | 12:24 am |

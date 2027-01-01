@@ -1,12 +1,12 @@
 {
-  "totalSolved": 203,
-  "currentStreak": 2,
+  "totalSolved": 204,
+  "currentStreak": 1,
   "maxStreak": 22,
-  "lastSyncDate": "2026-12-31",
+  "lastSyncDate": "2027-01-02",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 99,
-    "medium": 87,
+    "medium": 88,
     "hard": 14,
     "basic": 3
   },
@@ -213,7 +213,8 @@
     "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true,
     "LeetCode_Traffic_Signal_Color": true,
     "LeetCode_Kth_Distinct_String_in_an_Array": true,
-    "LeetCode_Find_Center_of_Star_Graph": true
+    "LeetCode_Find_Center_of_Star_Graph": true,
+    "LeetCode_Sort_Colors": true
   },
   "activityHistory": {
     "2026-08-26": 1,
@@ -286,9 +287,10 @@
     "2026-12-22": 1,
     "2026-12-27": 1,
     "2026-12-30": 1,
-    "2026-12-31": 1
+    "2026-12-31": 1,
+    "2027-01-02": 1
   },
   "todayProblems": [
-    "Find Center of Star Graph"
+    "Sort Colors"
   ]
 }
